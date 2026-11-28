@@ -203,5 +203,7 @@ This project walked through a realistic, end-to-end attack chain — from a sing
 - A single weak link (one unsanitised login field) can cascade into multiple critical findings once chained together.
 
 ---
+Author 
+Dawit Nigus 
 
 *Educational project completed as part of the Networkwalks Cybersecurity and Ethical Hacking Internship, Week 4. All activity was performed against an authorised training target in a controlled environment.*
